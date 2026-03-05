@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1037709831582-73k5l61do56mrl1tmap4eku0plftl484.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1037709831582-73k5l61do56mrl1tmap4eku0plftl484</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1037709831582-6vd64via6ukp6vc41hf1pc88daco8brl.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDjNXnc6VPfnR4OTKfbLUo9ciB7xBAgyQg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1037709831582</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.healthyliving.mobile.stage</string>
+	<key>PROJECT_ID</key>
+	<string>ewg-healthyliving-staging</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ewg-healthyliving-staging.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1037709831582:ios:7de2799becb7d6cbb9fa8f</string>
+</dict>
+</plist>

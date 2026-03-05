@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>654386197077-q07scaq41i4pb052fee423f7tkduelpj.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.654386197077-q07scaq41i4pb052fee423f7tkduelpj</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>654386197077-5m80286mn31ihi3ja537341l2hmbfv66.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA3LPxJC3cdqs3EfzFzxnim8rb4zLnVj9I</string>
+	<key>GCM_SENDER_ID</key>
+	<string>654386197077</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>skindeepR</string>
+	<key>PROJECT_ID</key>
+	<string>ewg-healthyliving</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ewg-healthyliving.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:654386197077:ios:7c0053c02483012d9a5adc</string>
+	<key>DATABASE_URL</key>
+	<string>https://ewg-healthyliving.firebaseio.com</string>
+</dict>
+</plist>
