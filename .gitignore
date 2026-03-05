@@ -102,7 +102,8 @@ unlinked_spec.ds
 **/ios/Flutter/flutter_export_environment.sh
 **/ios/ServiceDefinitions.json
 **/ios/Runner/GeneratedPluginRegistrant.*
-
+**ios/prod/GoogleService-Info.plist
+**ios/stage/GoogleService-Info.plist
 # macOS
 **/Flutter/ephemeral/
 **/Pods/
